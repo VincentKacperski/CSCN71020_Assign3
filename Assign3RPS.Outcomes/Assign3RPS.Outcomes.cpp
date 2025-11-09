@@ -28,14 +28,29 @@ namespace Assign3RPSOutcomes
 		{
 
 			//Declaration
-			char playerOne[10] = {'P', 'a', 'p', 'e', 'r'};
-			char playerTwo[10] = {'R', 'o', 'c', 'k'};
+			char playerOne[10] = { 'P', 'a', 'p', 'e', 'r' };
+			char playerTwo[10] = { 'R', 'o', 'c', 'k' };
 
 			//Return winning outcome
 			char* outcome = outcomesRPS(playerOne, playerTwo);
 			Assert::AreEqual("Player1", outcome);
 
 		}
+
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1RockScissors)
+		{
+
+			//Declaration
+			char playerOne[10] = {'R', 'o', 'c', 'k'};
+			char playerTwo[10] = {'S', 'c', 'i', 's', 's', 'o', 'r', 's'};
+
+			//Return winning outcome
+			char* outcome = outcomesRPS(playerOne, playerTwo);
+			Assert::AreEqual("pla", outcome);
+
+		}
+
+		
 
 	};
 }
