@@ -37,7 +37,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1ScissorsRock)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2ScissorsRock)
 		{
 
 			//Declaration
@@ -63,7 +63,7 @@ namespace Assign3RPSOutcomes
 
 		}	
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1PaperScissors)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2PaperScissors)
 		{
 
 			//Declaration
