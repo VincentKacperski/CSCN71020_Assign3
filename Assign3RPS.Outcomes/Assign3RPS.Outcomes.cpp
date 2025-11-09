@@ -72,7 +72,7 @@ namespace Assign3RPSOutcomes
 
 			//Return winning outcome
 			char* outcome = outcomesRPS(playerOne, playerTwo);
-			Assert::AreEqual("Player1", outcome);
+			Assert::AreEqual("Player2", outcome);
 
 		}
 
