@@ -19,7 +19,7 @@ namespace Assign3RPSOutcomes
 			char playerTwo[10] = {'P', 'a', 'p', 'e', 'r'};
 
 			//Return winning outcome
-			char* outcome = outcomesRPS(playerOne, playerTwo);
+			const char* outcome = outcomesRPS(playerOne, playerTwo);
 			Assert::AreEqual("Player2", outcome);
 
 		}
@@ -45,7 +45,7 @@ namespace Assign3RPSOutcomes
 			char playerTwo[10] = {'R', 'o', 'c', 'k' };
 
 			//Return winning outcome
-			char* outcome = outcomesRPS(playerOne, playerTwo);
+			const char* outcome = outcomesRPS(playerOne, playerTwo);
 			Assert::AreEqual("Player2", outcome);
 
 		}
@@ -58,7 +58,7 @@ namespace Assign3RPSOutcomes
 			char playerTwo[10] = { 'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
 
 			//Return winning outcome
-			char* outcome = outcomesRPS(playerOne, playerTwo);
+			const char* outcome = outcomesRPS(playerOne, playerTwo);
 			Assert::AreEqual("Player1", outcome);
 
 		}	
@@ -71,7 +71,7 @@ namespace Assign3RPSOutcomes
 			char playerTwo[10] = {'S', 'c', 'i', 's', 's', 'o', 'r', 's'};
 
 			//Return winning outcome
-			char* outcome = outcomesRPS(playerOne, playerTwo);
+			const char* outcome = outcomesRPS(playerOne, playerTwo);
 			Assert::AreEqual("Player2", outcome);
 
 		}
