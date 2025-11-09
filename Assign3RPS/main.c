@@ -46,19 +46,19 @@ char* outcomesRPS(char playerOne[10], char playerTwo[10]) {
 							return "Player1";
 
 						} else {
-							//Equal choice validation (7)
+							//Equal choice validation for "Paper" (7)
 							if (strcmp(playerTwo, "Paper") == 0 && strcmp(playerOne, "Paper") == 0) {
 
 								return "Draw";
 
 							} else {
-								//Equal choice validation (8)
+								//Equal choice validation for "Rock" (8)
 								if (strcmp(playerTwo, "Rock") == 0 && strcmp(playerOne, "Rock") == 0) {
 
 									return "Draw";
 
 								} else {
-									//Equal choice validation (9)
+									//Equal choice validation for "Scissors" (9)
 									if (strcmp(playerTwo, "Scissors") == 0 && strcmp(playerOne, "Scissors") == 0) {
 
 										return "Draw";
