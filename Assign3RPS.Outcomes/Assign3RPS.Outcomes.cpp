@@ -28,8 +28,8 @@ namespace Assign3RPSOutcomes
 		{
 
 			//Declaration
-			char playerOne[10] = { 'P', 'a', 'p', 'e', 'r' };
-			char playerTwo[10] = { 'R', 'o', 'c', 'k' };
+			char playerOne[10] = {'P', 'a', 'p', 'e', 'r'};
+			char playerTwo[10] = {'R', 'o', 'c', 'k' };
 
 			//Return winning outcome
 			char* outcome = outcomesRPS(playerOne, playerTwo);
@@ -41,12 +41,12 @@ namespace Assign3RPSOutcomes
 		{
 
 			//Declaration
-			char playerOne[10] = {'R', 'o', 'c', 'k'};
-			char playerTwo[10] = {'S', 'c', 'i', 's', 's', 'o', 'r', 's'};
+			char playerOne[10] = { 'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
+			char playerTwo[10] = { 'R', 'o', 'c', 'k' };
 
 			//Return winning outcome
 			char* outcome = outcomesRPS(playerOne, playerTwo);
-			Assert::AreEqual("pla", outcome);
+			Assert::AreEqual("Player2", outcome);
 
 		}
 
