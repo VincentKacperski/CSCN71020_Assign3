@@ -11,7 +11,7 @@ namespace Assign3RPSOutcomes
 	{
 	public:
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2RockPaper)
 		{
 
 			//Declaration
@@ -24,7 +24,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1PaperRock)
 		{
 
 			//Declaration
