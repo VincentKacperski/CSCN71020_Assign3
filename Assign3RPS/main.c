@@ -19,12 +19,13 @@ char* outcomesRPS(char playerOne[10], char playerTwo[10]) {
 			}
 		}
 	}
-	return "Invalid";
 
+	//If all other rounds fail
+	return "Invalid";
 }
 
 int main(int argc, char* argv[]) {
 
-	//No codeing needed
+	//No coding needed
 
 }
