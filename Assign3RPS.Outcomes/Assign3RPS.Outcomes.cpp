@@ -98,7 +98,7 @@ namespace Assign3RPSOutcomes
 
 			//Return winning outcome
 			const char* outcome = outcomesRPS(playerOne, playerTwo);
-			Assert::AreEqual("layer1", outcome);
+			Assert::AreEqual("Draw", outcome);
 
 		}
 
