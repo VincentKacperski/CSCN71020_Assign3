@@ -7,7 +7,7 @@ extern "C" char* outcomesRPS(char playerOne[10], char playerTwo[10]);
 
 namespace Assign3RPSOutcomes
 {
-	TEST_CLASS(Assign3RPSOutcomes)
+	TEST_CLASS(RPSOutcomes)
 	{
 	public:
 
