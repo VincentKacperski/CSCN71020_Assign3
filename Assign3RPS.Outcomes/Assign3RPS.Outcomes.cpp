@@ -115,5 +115,18 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeInvalidNullCase)
+		{
+
+			//Declaration
+			char playerOne[10] = {};
+			char playerTwo[10] = {};
+
+			//Return winning outcome
+			const char* outcome = outcomesRPS(playerTwo, playerOne);
+			Assert::AreEqual("Invalid", outcome);
+
+		}
+
 	};
 }
