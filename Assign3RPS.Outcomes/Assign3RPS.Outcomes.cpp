@@ -11,16 +11,15 @@ namespace Assign3RPSOutcomes
 	{
 	public:
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2)
 		{
 			//Declaration
-			char* outcome;
-			char playerOne[10] = { 'R', 'o', 'c', 'k' };
-			char playerTwo[10] = { 'P', 'a', 'p', 'e', 'r' };
+			char playerOne[10] = {'R', 'o', 'c', 'k'};
+			char playerTwo[10] = {'P', 'a', 'p', 'e', 'r'};
 
 			//Return winning outcome
-			outcome = outcomesRPS(playerOne, playerTwo);
-			Assert::AreEqual("Player1", outcome);
+			char* outcome = outcomesRPS(playerOne, playerTwo);
+			Assert::AreEqual("Player2", outcome);
 		}
 
 	};
