@@ -46,10 +46,16 @@ char* outcomesRPS(char playerOne[10], char playerTwo[10]) {
 							return "Player1";
 
 						} else {
-							if (strcmp(playerOne, playerTwo) == 0) {
+							if (strcmp(playerTwo, "") == 0 && strcmp(playerOne, "") == 0) {
 
-								return "Draw";
+								return "Invalid";
 
+							} else {
+								if (strcmp(playerOne, playerTwo) == 0) {
+
+									return "Draw";
+
+								}
 							}
 						}
 					}
