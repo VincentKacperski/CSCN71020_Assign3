@@ -102,5 +102,18 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeInvalidCaseSensitive)
+		{
+
+			//Declaration
+			char playerOne[10] = {'c', 'i', 's','r', 's' };
+			char playerTwo[10] = {'P', 'A', 'P', 'E', 'R' };
+
+			//Return winning outcome
+			const char* outcome = outcomesRPS(playerOne, playerTwo);
+			Assert::AreEqual("Inv", outcome);
+
+		}
+
 	};
 }
