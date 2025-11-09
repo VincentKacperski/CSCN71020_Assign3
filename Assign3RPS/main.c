@@ -10,6 +10,10 @@ char* outcomesRPS(char playerOne[10], char playerTwo[10]) {
 	//Winner determination
 	if (strcmp(playerOne, "Rock") == 0 && strcmp(playerTwo, "Paper") == 0) {
 		return "Player2";
+	} else {
+		if (strcmp(playerTwo, "Rock") == 0 && strcmp(playerOne, "Paper") == 0) {
+			return "Player";
+		}
 	}
 	return "Invalid";
 
