@@ -11,9 +11,12 @@ char* outcomesRPS(char playerOne[10], char playerTwo[10]) {
 	if (strcmp(playerOne, "Rock") == 0 && strcmp(playerTwo, "Paper") == 0) {
 		return "Player2";
 	}
+	return "Invalid";
 
 }
 
 int main(int argc, char* argv[]) {
+
 	//No codeing needed
+
 }
