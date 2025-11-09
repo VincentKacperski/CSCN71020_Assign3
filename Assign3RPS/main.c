@@ -27,6 +27,12 @@ char* outcomesRPS(char playerOne[10], char playerTwo[10]) {
 
 					return "Player1";
 
+				} else {
+					if (strcmp(playerTwo, "Scissors") == 0 && strcmp(playerOne, "Paper") == 0) {
+
+						return "Player2";
+
+					}
 				}
 			}
 		}

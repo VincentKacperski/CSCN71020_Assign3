@@ -63,5 +63,18 @@ namespace Assign3RPSOutcomes
 
 		}	
 
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1PaperScissors)
+		{
+
+			//Declaration
+			char playerOne[10] = {'P', 'a', 'p', 'e', 'r'};
+			char playerTwo[10] = {'S', 'c', 'i', 's', 's', 'o', 'r', 's'};
+
+			//Return winning outcome
+			char* outcome = outcomesRPS(playerOne, playerTwo);
+			Assert::AreEqual("Player1", outcome);
+
+		}
+
 	};
 }
