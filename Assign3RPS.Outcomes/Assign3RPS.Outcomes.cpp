@@ -89,16 +89,29 @@ namespace Assign3RPSOutcomes
 
 		}
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawAllRPS)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawAllRPS1)
 		{
 
 			//Declaration
-			char playerOne[10] = { 'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
-			char playerTwo[10] = { 'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
+			char playerOne[10] = {'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
+			char playerTwo[10] = {'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
 
 			//Return winning outcome
 			const char* outcome = outcomesRPS(playerOne, playerTwo);
 			Assert::AreEqual("Draw", outcome);
+
+		}
+
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawAllRPS2)
+		{
+
+			//Declaration
+			char playerOne[10] = {'a', 'p', 'e', 'r'};
+			char playerTwo[10] = {'P', 'a', 'p', 'e'};
+
+			//Return winning outcome
+			const char* outcome = outcomesRPS(playerOne, playerTwo);
+			Assert::AreEqual("Player1", outcome);
 
 		}
 
