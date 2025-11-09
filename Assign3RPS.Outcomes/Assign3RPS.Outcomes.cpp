@@ -106,12 +106,12 @@ namespace Assign3RPSOutcomes
 		{
 
 			//Declaration
-			char playerOne[10] = {'c', 'i', 's','r', 's' };
+			char playerOne[10] = {'c', 'i', 's', 'r', 's' };
 			char playerTwo[10] = {'P', 'A', 'P', 'E', 'R' };
 
 			//Return winning outcome
 			const char* outcome = outcomesRPS(playerOne, playerTwo);
-			Assert::AreEqual("Inv", outcome);
+			Assert::AreEqual("Invalid", outcome);
 
 		}
 
