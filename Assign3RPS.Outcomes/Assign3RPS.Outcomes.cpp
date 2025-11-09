@@ -89,5 +89,18 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawAllRPS)
+		{
+
+			//Declaration
+			char playerOne[10] = { 'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
+			char playerTwo[10] = { 'S', 'c', 'i', 's', 's', 'o', 'r', 's' };
+
+			//Return winning outcome
+			const char* outcome = outcomesRPS(playerOne, playerTwo);
+			Assert::AreEqual("layer1", outcome);
+
+		}
+
 	};
 }
