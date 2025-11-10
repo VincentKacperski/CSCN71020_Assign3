@@ -11,6 +11,7 @@ namespace Assign3RPSOutcomes
 	{
 	public:
 
+		//Rock Paper Outcome (1)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2RockPaper)
 		{
 
@@ -24,6 +25,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		//Paper Rock Outcome (2)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1PaperRock)
 		{
 
@@ -37,6 +39,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		//Paper Rock Outcome (3)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2ScissorsRock)
 		{
 
@@ -50,6 +53,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		//Rock Scissors Outcome (4)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1RockScissors)
 		{
 
@@ -63,6 +67,7 @@ namespace Assign3RPSOutcomes
 
 		}	
 
+		//Rock Scissors Outcome (5)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer2PaperScissors)
 		{
 
@@ -76,6 +81,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		//Scissors Paper Outcome (6)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomePlayer1ScissorsPaper)
 		{
 
@@ -89,7 +95,8 @@ namespace Assign3RPSOutcomes
 
 		}
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawAllRPS1)
+		//Scissors Draw Outcome (7)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawScissors)
 		{
 
 			//Declaration
@@ -102,7 +109,8 @@ namespace Assign3RPSOutcomes
 
 		}
 
-		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawAllRPS2)
+		//Paper Draw Outcome (8)
+		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeDrawPaper)
 		{
 
 			//Declaration
@@ -115,6 +123,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		//Case Sensitive Invalid Outcome (9)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeInvalidCaseSensitive)
 		{
 
@@ -128,6 +137,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		//Null Invalid Outcome (10)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeInvalidNullCase)
 		{
 
@@ -141,6 +151,7 @@ namespace Assign3RPSOutcomes
 
 		}
 
+		//Edge Case Invalid Outcome (11)
 		TEST_METHOD(TestingOutcomesRPSFunction_OutcomesRPC_OutcomeInvalidEdgeCase)
 		{
 
@@ -148,7 +159,7 @@ namespace Assign3RPSOutcomes
 			char playerOne[10] = {'0'};
 			char playerTwo[10] = {'0'};
 
-			//Return winning outcome
+			//Return winning outcome (8)
 			const char* outcome = outcomesRPS(playerTwo, playerOne);
 			Assert::AreEqual("Invalid", outcome);
 
